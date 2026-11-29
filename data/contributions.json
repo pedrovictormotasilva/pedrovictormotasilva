@@ -2,41 +2,6 @@
   "username": "pedrovictormotasilva",
   "days": [
     {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-11-30",
       "level": 0,
       "count": 0
@@ -1853,14 +1818,19 @@
     },
     {
       "date": "2026-11-28",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total_last_year": 96,
+    "total_last_year": 97,
     "current_streak": 0,
-    "longest_streak": 87,
+    "longest_streak": 88,
     "best_day": {
       "date": "2026-09-02",
       "count": 5
@@ -1878,8 +1848,8 @@
       "2026-08": 0,
       "2026-09": 33,
       "2026-10": 31,
-      "2026-11": 27
+      "2026-11": 28
     },
-    "generated_at": "2026-11-28T15:28:37.613475Z"
+    "generated_at": "2026-11-29T15:30:06.606227Z"
   }
 }
